@@ -1,4 +1,4 @@
-- [ホーム](https://github.com/bbbbruno/ranking-memo/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)
+- [ホーム](https://github.com/bbbbruno/ranking-memo/wiki/)
 - 開発
     - [[開発の流れ]]
 - 仕様書
